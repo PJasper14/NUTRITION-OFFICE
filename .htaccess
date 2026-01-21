@@ -1,0 +1,15 @@
+# Enable error reporting (remove in production)
+php_flag display_errors On
+php_value error_reporting E_ALL
+
+# Set default charset
+AddDefaultCharset UTF-8
+
+# Prevent directory listing
+Options -Indexes
+
+# Enable URL rewriting (if needed)
+RewriteEngine On
+
+# Redirect to index if accessing root
+DirectoryIndex index.php
